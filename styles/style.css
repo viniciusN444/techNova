@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --colorPrincipal: #39537E;
+    --azulSecond: #39537E;
+    --corText: #40475C;
+}
+
+body{
+    background-color: #F8F8FC;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+header .container_info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column nowrap;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+header .container_info button{
+    display: flex;
+    align-self: flex-end;
+    margin-top: 25px;
+    border-width: 100%;
+}
+
+header .container_info h2{
+    color: var(--corText);
+}
+
+header .container_info button{
+    background-color: var(--azulSecond);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+.sidebar{
+    background-color: var(--colorPrincipal);
+    height: 100%;
+    width: 200px;
+    max-width: 200px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.sidebar h1{
+  color: white;
+  font-weight: bold;
+  text-align: center;  
+}
+
+.sidebar .container_links{
+    margin-top: 25px;
+    list-style-type: none;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 10px;
+}
+
+.sidebar .container_links a{
+    color: white;
+    text-decoration: none;
+}
+
+main .cards{
+    background-color: white;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+
+.card h2{
+    color: var(--corText);
+    font-weight: normal;
+}
+
+.card p{
+    text-align: center;
+    color: var(--corText);
+    font-weight: bold;
+}
+
+.card  h2{
+    text-align: center;
+}
+
+.desempenho{
+    background-color: white;
+    margin-top: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.desempenho h2{
+    margin-bottom: 10px;
+}
+
+.desempenho p{
+    text-align: justify;
+}
+
+.desempenho .grafico{
+    margin-top: 20px;
+}
+
+.users{
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.users h2{
+    margin-bottom: 20px;
+}
+
+.users ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.users span{
+    color: var(--corText);
+    font-weight: bold;
+}
+
+footer{
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
